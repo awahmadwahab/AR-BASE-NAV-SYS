@@ -1,0 +1,6 @@
+{
+  "name": "Campus AR Nav",
+  "description": "Seamless Indoor & Outdoor Campus Navigation Using Augmented Reality. Built for University of Engineering and Technology, Lahore.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": []
+}
